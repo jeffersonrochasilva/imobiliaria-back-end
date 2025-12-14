@@ -10,7 +10,8 @@ class ImovelController {
     });
   }
 
-  // GET /imoveis de testes
+  // GET /imoveis de testes testes
+
   async index(req, res) {
     return res.json({
       message: "Lista de imóveis",
